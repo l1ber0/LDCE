@@ -1,0 +1,7 @@
+# Install a CUDA-enabled PyTorch build separately.
+# Versions observed in the local imvc4070 environment on 2026-11-04.
+numpy==1.26.4
+scipy==1.10.1
+scikit-learn==1.7.2
+munkres==1.1.4
+matplotlib==3.10.9

@@ -1,0 +1,48 @@
+{
+  "eval": {
+    "datasets": ["Synthetic3d"],
+    "missing_rates": [0.1, 0.5],
+    "seeds": [1],
+    "epochs": 200,
+    "eval_every": 10,
+    "mask_seed": 1,
+    "diffusion_only": true,
+    "metric_weights": {"acc": 1.0, "nmi": 0.0, "ari": 0.0}
+  },
+  "search": {
+    "max_gen": 30,
+    "pop_size": 16,
+    "n_elite": 4,
+    "n_find_similar": 3,
+    "n_find_different": 3,
+    "n_new": 2,
+    "patience": 5,
+    "min_improve": 0.0001
+  },
+  "llm": {
+    "provider": "deepseek",
+    "model": "deepseek-chat",
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "base_url": "https://api.deepseek.com",
+    "max_tokens": 4096,
+    "temperature": 1.0,
+    "allow_local_fallback": true
+  },
+  "promotion": {
+    "enabled": true,
+    "dataset": "Reuters",
+    "gate_metrics": ["acc", "nmi", "ari"],
+    "gate_mode": "all",
+    "gate_margin": 0.0,
+    "reuters_subsample": 2000,
+    "reuters_missing_rates": [0.5],
+    "reuters_seeds": [1],
+    "reuters_epochs": 50,
+    "reuters_eval_every": 10
+  },
+  "pop_path": "generated/ldc_pop.jsonl",
+  "history_path": "generated/ldc_history.jsonl",
+  "report_path": "generated/ldc_report.md",
+  "seed_path": "generated/pop.jsonl",
+  "device": "cuda"
+}
