@@ -1,4 +1,4 @@
-# {Beyond Manual Design: Evolving Diffusion Conditions with LLMs for Incomplete Multi-View Clustering
+# Beyond Manual Design: Evolving Diffusion Conditions with LLMs for Incomplete Multi-View Clustering
 
 [Quick start](#-quick-start) · [Motivation & Framework](#-motivation--framework) · [Datasets](#-benchmark-datasets)
 
