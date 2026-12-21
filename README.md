@@ -2,8 +2,9 @@
 
 [Quick start](#-quick-start) · [Motivation & Framework](#-motivation--framework) · [Datasets](#-benchmark-datasets)
 
-**Authors:** Qian Guo, Hao Li, Shuai Li, Gaohui Zuo, Zhihua Cui, **Xinyan Liang\***  
-\*Corresponding author.
+**Authors:** Qian Guo, Hao Li, **Xinyan Liang\***, Shuai Li, Gaohui Zuo, Zhihua Cui
+
+\* **Corresponding author:** Xinyan Liang
 
 LDCE formulates diffusion-condition design for incomplete multi-view clustering (IMVC) as an automated evolutionary search over structured, executable six-axis specifications. This repository provides two modules:
 
