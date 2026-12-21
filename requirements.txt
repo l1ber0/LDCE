@@ -1,0 +1,7 @@
+# Install a CUDA-enabled PyTorch build separately (matching your CUDA driver).
+# Tested with Python 3.10 and PyTorch 2.11.0.
+numpy>=1.26,<3.0
+scipy>=1.10
+scikit-learn>=1.5
+munkres>=1.1.4
+matplotlib>=3.8
